@@ -1,5 +1,6 @@
 const TOKEN_KEY = "cybershield_token";
 const AI_SESSION_KEY = "cybershield_ai_session";
+const API_BASE_URL = import.meta.env.VITE_API_URL || "";
 
 export function getStoredToken(): string | null {
   return localStorage.getItem(TOKEN_KEY);
@@ -35,7 +36,7 @@ export async function apiRequest<T = any>(
     headers.set("Authorization", `Bearer ${token}`);
   }
 
-  const res = await fetch(path, {
+  const res = await fetch(`${API_BASE_URL}${path}`, {
     ...options,
     headers,
     credentials: "include",
@@ -69,7 +70,7 @@ export async function downloadFileBlob(path: string, filename: string): Promise<
   if (token) {
     headers.set("Authorization", `Bearer ${token}`);
   }
-  const res = await fetch(path, { headers, credentials: "include" });
+  const res = await fetch(`${API_BASE_URL}${path}`, { headers, credentials: "include" });
   if (!res.ok) {
     throw new Error("Could not download file.");
   }
