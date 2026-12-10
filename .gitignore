@@ -1,0 +1,16 @@
+@"
+node_modules/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.env
+.env.*
+!.env.example
+cybershield.db
+"@ | Set-Content .gitignore
