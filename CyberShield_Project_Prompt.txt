@@ -1,0 +1,738 @@
+PROJECT NAME: CYBERSHIELD
+
+AI-Powered Cyber Security Awareness and Threat Detection Platform
+
+Build a complete, modern, responsive, AI-powered cybersecurity web
+application named CyberShield.
+
+CORE OBJECTIVE
+
+CyberShield is a cybersecurity awareness and threat detection platform
+designed to protect users against:
+
+1.  Phishing attacks and fraudulent websites.
+2.  Digital arrest scams and online impersonation fraud.
+3.  Malicious Android applications and suspicious APK files.
+
+The platform must combine intelligent threat detection, cybersecurity
+education, interactive scanning tools, personalized recommendations, and
+an AI-powered assistant that simplifies the entire user experience.
+
+The application must be fully functional, not just a static frontend
+prototype.
+
+------------------------------------------------------------------------
+
+1. DESIGN SYSTEM – PREMIUM LIQUID GLASS UI/UX
+
+Use an advanced Apple-inspired Liquid Glass design language throughout
+the application.
+
+Visual Style
+
+-   Frosted glass cards with backdrop blur.
+-   Semi-transparent navigation bars.
+-   Layered translucent surfaces.
+-   Subtle glass reflections and borders.
+-   Soft ambient gradients.
+-   Floating glass elements.
+-   Smooth hover animations.
+-   Fluid transitions between pages.
+-   Rounded corners between 18px and 28px.
+-   Premium shadows and depth effects.
+-   Minimalist Lucide icons.
+-   Smooth Framer Motion animations.
+
+Color Palette
+
+-   Background: #080D1B.
+-   Secondary background: #101A30.
+-   Primary accent: #35D9FF.
+-   Secondary accent: #9B8CFF.
+-   Success: #20D9A0.
+-   Warning: #FFB84D.
+-   Danger: #FF5263.
+-   Glass surfaces: rgba(255,255,255,0.07).
+-   Glass borders: rgba(255,255,255,0.15).
+
+Use a premium typography system such as Inter or SF Pro.
+
+Create both dark and light themes.
+
+The interface should look futuristic, clean, premium, professional, and
+trustworthy. Avoid excessive neon effects.
+
+Ensure complete responsiveness across desktops, tablets, and
+smartphones.
+
+------------------------------------------------------------------------
+
+2. LANDING PAGE
+
+Create an impressive landing page.
+
+Navigation Bar
+
+-   CyberShield logo.
+-   Home.
+-   Features.
+-   Threat Detection.
+-   Learning Center.
+-   About Us.
+-   Login.
+-   Get Started.
+
+Hero Section
+
+Main heading:
+
+“Stay Alert. Stay Protected. Stay CyberSmart.”
+
+Supporting description:
+
+“Your intelligent cybersecurity companion. Detect phishing, identify
+digital arrest scams, analyze suspicious applications, and stay
+protected in the digital world.”
+
+Buttons: - Start Scanning. - Explore Features.
+
+Include an animated futuristic cybersecurity illustration with floating
+glass elements.
+
+Landing Page Sections
+
+1.  Hero section.
+2.  Three main threat protection modules.
+3.  How CyberShield works.
+4.  AI-powered protection introduction.
+5.  Cybersecurity awareness statistics.
+6.  Latest cyber threat alerts.
+7.  Why choose CyberShield.
+8.  Testimonials using clearly identified demo content.
+9.  Frequently asked questions.
+10. Footer with official reporting resources.
+
+------------------------------------------------------------------------
+
+3. USER AUTHENTICATION
+
+Implement:
+
+-   User registration.
+-   Login and logout.
+-   Forgot password.
+-   Password reset.
+-   Password visibility toggle.
+-   Form validation.
+-   Secure password hashing.
+-   Session management.
+-   Protected routes.
+-   User profile management.
+
+Include Google authentication only if properly configured.
+
+------------------------------------------------------------------------
+
+4. USER DASHBOARD
+
+Create a premium Liquid Glass dashboard.
+
+Sidebar Navigation
+
+-   Overview.
+-   Phishing Scanner.
+-   Digital Arrest Detector.
+-   APK Scanner.
+-   AI Cyber Assistant.
+-   Security Awareness.
+-   Learning Center.
+-   Scan History.
+-   Reports.
+-   Profile.
+-   Settings.
+
+Dashboard Overview
+
+Display glass cards containing:
+
+-   Total scans.
+-   Safe URLs.
+-   Suspicious threats.
+-   Dangerous threats.
+-   APK files analyzed.
+-   Security awareness score.
+
+Additional Dashboard Features
+
+-   Weekly scanning activity.
+-   Threat category distribution.
+-   Recent scanning activity.
+-   Latest cybersecurity news and alerts.
+-   Personalized security recommendations.
+-   Learning progress.
+-   Security achievement badges.
+
+Use interactive charts with Recharts.
+
+All dashboard information must come from real database records or
+clearly labeled sample data.
+
+------------------------------------------------------------------------
+
+5. MODULE ONE – PHISHING DETECTION
+
+Develop a functional phishing URL detection module.
+
+User Interface
+
+-   URL input field.
+-   Scan URL button.
+-   URL analysis loading animation.
+-   Risk assessment result card.
+
+Detection Features
+
+-   URL structure analysis.
+-   HTTPS verification.
+-   Suspicious domain detection.
+-   Lookalike domain detection.
+-   URL shortening detection.
+-   IP-based URL identification.
+-   Suspicious character detection.
+-   Domain reputation checking.
+-   Threat intelligence API integration.
+-   Detection of known phishing indicators.
+
+Results Page
+
+Display:
+
+-   Risk score (0–100).
+-   Classification: Safe, Suspicious, Dangerous.
+-   Detected warning indicators.
+-   Domain information where available.
+-   HTTPS status.
+-   Analysis explanation.
+-   Recommended actions.
+
+Never automatically open submitted URLs.
+
+Never claim a website is completely safe based only on heuristic
+analysis.
+
+------------------------------------------------------------------------
+
+6. MODULE TWO – DIGITAL ARREST SCAM DETECTOR
+
+Develop an intelligent digital arrest scam analysis module.
+
+User Input
+
+Allow users to:
+
+-   Paste suspicious messages.
+-   Paste WhatsApp conversations.
+-   Paste SMS content.
+-   Paste suspicious email content.
+-   Upload screenshots for OCR-based text extraction, if supported.
+
+Detection Capabilities
+
+Identify:
+
+-   Fake police and CBI impersonation.
+-   Fake ED and government officer impersonation.
+-   Threats of immediate arrest.
+-   Fake digital arrest notices.
+-   Video-call intimidation.
+-   Demands for money or penalties.
+-   Requests for OTPs and banking details.
+-   Suspicious UPI payment requests.
+-   Urgency and psychological pressure tactics.
+-   Instructions to keep the conversation secret.
+
+AI Message Analysis
+
+Use NLP or an AI model to analyze message context and identify
+suspicious language patterns.
+
+Results
+
+Show:
+
+-   Scam risk score.
+-   Risk classification.
+-   Highlighted suspicious phrases.
+-   Explanation of detected red flags.
+-   Recommended next steps.
+-   Emergency safety guidance.
+
+Emergency Assistance
+
+Display:
+
+-   Never transfer money under pressure.
+-   Never share OTPs or banking credentials.
+-   Never install remote access applications on an unknown caller’s
+    instructions.
+-   Verify official claims independently.
+-   Preserve relevant evidence.
+
+India-specific reporting: - National Cyber Crime Reporting Portal:
+https://cybercrime.gov.in/ - Cybercrime helpline: 1930.
+
+------------------------------------------------------------------------
+
+7. MODULE THREE – MALICIOUS APK SCANNER
+
+Build a functional Android APK static analysis module.
+
+Features
+
+-   APK upload.
+-   File type validation.
+-   File size restrictions.
+-   Application metadata extraction.
+-   Package name extraction.
+-   Permission analysis.
+-   Application signature information.
+-   Suspicious permission combination detection.
+-   Malware indicator checking.
+-   Threat intelligence integration where available.
+
+Permissions to Analyze
+
+-   SMS.
+-   Contacts.
+-   Camera.
+-   Microphone.
+-   Location.
+-   Accessibility services.
+-   Overlay permissions.
+-   Background execution.
+-   Installation of unknown applications.
+
+Analysis Results
+
+Display:
+
+-   Application name.
+-   Package name.
+-   Version.
+-   Requested permissions.
+-   Suspicious permissions.
+-   Security warnings.
+-   Risk score.
+-   Overall classification.
+-   Detailed recommendations.
+
+Use Androguard or a suitable Android static-analysis framework.
+
+Never execute an uploaded APK. Analyze it in an isolated, restricted
+environment.
+
+Clearly explain that suspicious permissions are indicators, not
+definitive proof of malware.
+
+------------------------------------------------------------------------
+
+8. NEW MAJOR FEATURE – CYBERSHIELD AI PERSONAL ASSISTANT
+
+Create a powerful, intelligent, conversational AI chatbot named:
+
+CyberShield AI – Your Personal Cybersecurity Guide
+
+This should be a major feature of the platform, not just a basic
+chatbot.
+
+Its purpose is to simplify navigation, explain cybersecurity concepts,
+guide users through scanning tools, and provide contextual assistance.
+
+A. AI Chatbot Interface
+
+Create a floating AI assistant button visible across the entire
+application.
+
+When clicked, open a beautiful Liquid Glass chat panel.
+
+Chat interface should include:
+
+-   Glassmorphism chat window.
+-   Animated AI avatar.
+-   Welcome message.
+-   Typing indicator.
+-   User and AI message bubbles.
+-   Smooth message transitions.
+-   Message timestamps.
+-   Quick suggestion buttons.
+-   Clear conversation option.
+-   Chat history.
+-   Minimize and expand controls.
+-   Mobile-friendly full-screen chat mode.
+
+B. Initial Welcome Message
+
+The chatbot should greet users with:
+
+“Hi! I’m CyberShield AI, your personal cybersecurity guide. I can help
+you detect suspicious links, identify digital arrest scams, analyze APK
+files, and understand online threats.
+
+What would you like help with today?”
+
+Show quick action buttons:
+
+-   Check a suspicious link.
+-   Analyze a scam message.
+-   Check an Android application.
+-   Learn about digital arrest scams.
+-   Improve my online safety.
+
+C. Intelligent Platform Navigation
+
+The AI must help users navigate the application.
+
+Examples:
+
+User: “How can I check whether a link is fake?”
+
+AI: “You can use our Phishing Scanner. I’ll guide you there. Open the
+Phishing Scanner from your dashboard and paste the suspicious URL.”
+
+Include functional navigation actions such as:
+
+-   Open Phishing Scanner.
+-   Open Digital Arrest Detector.
+-   Open APK Scanner.
+-   Open Learning Center.
+-   Open Scan History.
+-   Open Security Settings.
+
+The chatbot should be able to trigger these actions through approved
+frontend navigation functions, with user confirmation when appropriate.
+
+D. Context-Aware Assistance
+
+The AI should understand the current page and provide relevant help.
+
+Examples:
+
+On the phishing scanner page: - Explain how to scan URLs. - Explain risk
+scores. - Explain suspicious domains.
+
+On the digital arrest page: - Explain digital arrest scams. - Identify
+common fraud patterns. - Explain emergency actions.
+
+On the APK scanner page: - Explain Android permissions. - Explain
+suspicious application behavior. - Explain scan results.
+
+On the dashboard: - Explain statistics. - Help users understand their
+security score. - Recommend relevant learning modules.
+
+E. AI-Powered Scam Analysis
+
+Allow users to paste a suspicious message directly into the chatbot.
+
+The AI should:
+
+1.  Analyze the text.
+2.  Identify possible scam indicators.
+3.  Explain why the message is suspicious.
+4.  Provide a risk assessment.
+5.  Recommend immediate safety steps.
+6.  Offer to open the appropriate detection module.
+
+Do not present AI-generated probability scores as verified forensic
+results.
+
+F. Beginner-Friendly Explanations
+
+The AI must explain cybersecurity topics in simple language.
+
+For example:
+
+User: “What is phishing?”
+
+AI: “Phishing is an online trick where scammers pretend to be a trusted
+company or person to steal your passwords, banking details, or personal
+information.”
+
+Use simple language and practical examples.
+
+Avoid unnecessary technical jargon.
+
+G. Emergency Support Mode
+
+Add a dedicated emergency support option.
+
+If a user reports that they are currently experiencing a scam, the
+chatbot should prioritize:
+
+-   Stop communicating with the suspicious caller.
+-   Do not transfer money.
+-   Do not share OTPs or passwords.
+-   Contact their bank immediately if financial details were shared.
+-   Contact India’s cybercrime helpline 1930 if money was lost.
+-   Visit https://cybercrime.gov.in/ to report the incident.
+-   Preserve screenshots, phone numbers, and transaction evidence.
+
+Never claim to contact police, freeze accounts, or reverse transactions
+on behalf of users.
+
+H. AI Assistant Technical Requirements
+
+-   Integrate a real LLM API through the backend.
+-   Store API keys securely in environment variables.
+-   Never expose API keys in frontend code.
+-   Maintain conversational context.
+-   Implement message history.
+-   Add rate limiting.
+-   Validate user input.
+-   Handle API errors gracefully.
+-   Display clear fallback responses if the AI service is unavailable.
+-   Protect against prompt injection and malicious uploaded content.
+
+The AI assistant must not falsely claim to have performed a scan. It
+should use actual scanner results when available.
+
+------------------------------------------------------------------------
+
+9. CYBERSECURITY AWARENESS LEARNING CENTER
+
+Create a complete learning platform.
+
+Learning Categories
+
+-   Phishing awareness.
+-   Digital arrest scams.
+-   Malicious applications.
+-   UPI fraud.
+-   OTP scams.
+-   Social engineering.
+-   Password security.
+-   Identity theft.
+-   Safe browsing.
+-   Mobile security.
+
+Features
+
+-   Educational articles.
+-   Real-world scam examples.
+-   Interactive lessons.
+-   Multiple-choice quizzes.
+-   Instant feedback.
+-   Learning progress tracking.
+-   Achievement badges.
+-   Beginner, Intermediate, and Advanced levels.
+-   Cybersecurity awareness score.
+
+------------------------------------------------------------------------
+
+10. AI CYBERSECURITY NEWS AND ALERTS
+
+Create a cybersecurity updates section.
+
+Features:
+
+-   Latest phishing trends.
+-   New online scam warnings.
+-   Android malware awareness.
+-   Government cybersecurity advisories.
+-   Safety announcements.
+-   Important security notifications.
+
+Use verified news or official advisory sources. Display source names and
+publication dates.
+
+------------------------------------------------------------------------
+
+11. SCAN HISTORY AND REPORT GENERATION
+
+Create a scan history page.
+
+Display:
+
+-   Scan ID.
+-   Date and time.
+-   Scan category.
+-   URL or filename, appropriately masked.
+-   Risk score.
+-   Risk classification.
+-   Detailed result.
+
+Allow users to:
+
+-   View scan reports.
+-   Filter scan history.
+-   Search previous scans.
+-   Delete scan records.
+-   Download PDF reports.
+
+Users must only access their own scan history.
+
+------------------------------------------------------------------------
+
+12. ADMIN DASHBOARD
+
+Create a separate admin interface.
+
+Features:
+
+-   Total users.
+-   Total scans.
+-   Threat detection statistics.
+-   Most common threat categories.
+-   User management.
+-   Learning content management.
+-   Quiz management.
+-   Security alert management.
+-   Analytics and reports.
+
+Use role-based access control to restrict admin functionality.
+
+------------------------------------------------------------------------
+
+13. SETTINGS AND USER PROFILE
+
+Implement:
+
+-   Profile information.
+-   Change password.
+-   Theme selection.
+-   Notification preferences.
+-   Chatbot preferences.
+-   Privacy settings.
+-   Account deletion.
+-   Scan history management.
+
+------------------------------------------------------------------------
+
+14. TECHNOLOGY STACK
+
+Frontend
+
+-   React.js.
+-   TypeScript.
+-   Tailwind CSS.
+-   Framer Motion.
+-   Lucide React.
+-   Recharts.
+
+Backend
+
+-   Python FastAPI or Flask.
+-   REST APIs.
+-   Modular service architecture.
+
+Database
+
+-   PostgreSQL or MySQL.
+
+Security Analysis
+
+-   Python URL analysis.
+-   NLP/LLM-based scam detection.
+-   Androguard for APK static analysis.
+-   Threat intelligence API integrations.
+
+AI Assistant
+
+-   LLM API integration.
+-   Backend-based AI service.
+-   Context-aware conversation management.
+-   Secure API key management.
+
+------------------------------------------------------------------------
+
+15. APPLICATION SECURITY REQUIREMENTS
+
+Implement:
+
+-   Password hashing.
+-   Secure authentication.
+-   Input validation.
+-   Rate limiting.
+-   CSRF protection where applicable.
+-   Secure session management.
+-   Role-based access control.
+-   SQL injection prevention.
+-   XSS protection.
+-   Secure file uploads.
+-   File size and type validation.
+-   API key protection.
+-   Restricted APK analysis environment.
+-   Data privacy controls.
+
+Do not expose personal user information or uploaded content
+unnecessarily.
+
+------------------------------------------------------------------------
+
+16. FUNCTIONALITY REQUIREMENTS
+
+Every visible button must perform its intended action.
+
+Implement:
+
+-   Functional navigation.
+-   Working login and registration.
+-   Real backend connectivity.
+-   Functional URL scanning.
+-   Functional scam message analysis.
+-   Functional APK static analysis.
+-   Real AI chatbot integration.
+-   Persistent database storage.
+-   Interactive quizzes.
+-   Scan history.
+-   PDF reports.
+-   Working settings.
+-   Admin authentication.
+
+Do not create fake buttons, fake scan results, or fabricated AI
+responses.
+
+If a third-party API is unavailable, implement a clearly labeled
+fallback system and explain its limitations.
+
+Use realistic loading states, error handling, empty states, and success
+notifications.
+
+------------------------------------------------------------------------
+
+17. FINAL EXPECTED RESULT
+
+Build CyberShield as a premium, AI-powered cybersecurity SaaS platform
+with:
+
+1.  Modern Liquid Glass UI/UX.
+2.  Responsive landing page.
+3.  User authentication.
+4.  Interactive user dashboard.
+5.  Phishing URL scanner.
+6.  Digital arrest scam detector.
+7.  Malicious APK analyzer.
+8.  AI-powered personal cybersecurity chatbot.
+9.  Context-aware navigation assistance.
+10. Cybersecurity learning center.
+11. Interactive quizzes.
+12. Cybersecurity alerts.
+13. Scan history and PDF reports.
+14. Admin dashboard.
+15. Secure backend and database.
+
+FINAL BRAND IDENTITY
+
+Brand Name: CyberShield
+
+Main Tagline: “Think Before You Click. Stay Ahead of Cyber Threats.”
+
+AI Assistant Name: CyberShield AI
+
+AI Assistant Tagline: “Your Personal Guide to a Safer Digital World.”
+
+The final product should look and function like a professional
+cybersecurity SaaS application, suitable for a major engineering college
+project and live demonstration.
+
+Prioritize excellent UI/UX, practical functionality, real threat
+analysis, user-friendly AI assistance, security, and maintainable code.
